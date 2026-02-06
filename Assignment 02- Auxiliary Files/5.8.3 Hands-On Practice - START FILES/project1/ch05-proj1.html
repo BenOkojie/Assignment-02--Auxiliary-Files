@@ -11,7 +11,9 @@
 <body>
 
     <section>
+
          <h3>Data</h3>
+         <div class="table-container">
          <table name="orders">
           <caption>Orders</caption>
                <tr>
@@ -28,7 +30,7 @@
                     <td>John Doe</td>
                     <td>USA</td>
                     <td><progress value="75" max="100"></progress></td>
-                    <td><span class="status-processing">Processing</span></td>
+                    <td><span class="status status-processing">Processing</span></td>
                </tr>
                <tr>
                     <td>2</td>
@@ -36,7 +38,7 @@
                     <td>Jane Smith</td>
                     <td>UK</td>
                     <td><progress value="100" max="100"></progress></td>
-                    <td>Completed</td>
+                    <td><span class="status status-shipped">Shipped</span></td>
                </tr>
                <tr>
                     <td>3</td>
@@ -44,16 +46,45 @@
                     <td>Emily Johnson</td>
                     <td>Canada</td>
                     <td><progress value="50" max="100"></progress></td>
-                    <td>In Progress</td>
+                    <td><span class="status status-pending">Pending</span></td>
                </tr>
          </table>
-      
+      </div>
          
     </section>
     
     <section>
          <h3>Revise</h3>
-         
+         <form action="https://www.randyconnolly.com/tests/process.php" method="get">
+  <fieldset>
+    <legend>Filter Orders:</legend>
+    <label for="Customer">Customer:</label>
+     <br/>
+    <input type="text" id="Customer" name="Customer"><br><br>
+    <label for="Country">Country:</label>
+     <br/>
+    <select name="where" id="Country">
+     <option value="">choose a Country</option>
+      <option value="USA">USA</option>
+      <option value="UK">UK</option>
+      <option value="Canada">Canada</option>
+      
+
+    </select>
+    <br/><br/>
+    <label for="Status">Status:</label>
+     <br/>  
+      <input type="radio" id="processing" name="status" value="Processing">Processing
+      <input type="radio" id="shipped" name="status" value="Shipped">Shipped
+      <input type="radio" id="pending" name="status" value="Pending">Pending
+      
+     <br/> <br/>
+    <label for="orderDate">Order Date:</label>
+     <br/>
+    <input type="date" id="orderDate" name="orderDate"><br><br>
+    <input type="submit" value="Submit" class="submit-btn">
+  </fieldset>
+</form>
         
     </section>    
 
