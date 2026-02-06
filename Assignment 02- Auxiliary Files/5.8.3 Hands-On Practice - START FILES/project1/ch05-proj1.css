@@ -1,0 +1,58 @@
+/* general text formatting */
+
+
+body {
+   font-family: "Roboto", Verdana, Arial, sans-serif;
+   font-size: 100%;
+ background-color: #ECEFF1;    
+}
+
+section {
+   background-color: white;
+   margin: 1em 4em 1em 4em;
+   border: solid 1pt black;
+
+}
+section h3 {
+  color: white;
+  padding: 0.75rem;
+  background-color: #263238; 
+}
+
+.status {
+    border-radius: 0.25rem;
+    padding: 3px;
+    color: white;
+    
+}
+.status-processing {
+    background-color:    #E65100;    
+}
+.status-shipped {
+    background-color:   #4CAF50;    
+}
+.status-pending {
+    background-color:    #03A9F4;    
+}
+caption {
+    font-size: 1.25em;
+    font-weight: bold;
+    margin: 0.5em;
+    color: white;
+  padding: 0.75rem;
+  background-color: #607d8b; 
+}
+
+
+/* table formatting -- you will add these */
+
+table{
+    border-collapse: collapse;
+    width: 100%;
+    margin: 0.5em;
+}
+td{
+    padding: 0.5em;
+    text-align: left;
+    margin: 0.5em;
+}
