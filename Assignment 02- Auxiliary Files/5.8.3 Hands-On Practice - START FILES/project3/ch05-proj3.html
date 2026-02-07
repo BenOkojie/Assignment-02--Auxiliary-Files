@@ -13,10 +13,135 @@
 </header>
 <main>
    <section>
-      <form >
+      <form action="https://www.randyconnolly.com/tests/process.php" method="post">
          <fieldset>
             <legend>Photo Details</legend>
+               <table>
+                  <tr>
+      <td colspan="2">
+        <label for="title">Title</label><br>
+        <input class="form-input" type="text" id="title" name="title" placeholder="e.g., Sunlight in Calgary" required>
+      </td>
+    </tr>
+                  <tr>
+      <td colspan="2">
+        <label for="desc">Description</label><br>
+        <textarea id="desc" name="description" rows="4" placeholder="Write a short description..."></textarea>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <label for="continent">Continent</label><br>
+        <select id="continent" name="continent">
+          <option value="0">North America</option>
+          <option value="1">South America</option>
+          <option value="2">Europe</option>
+          <option value="3">Africa</option>
+          <option value="4">Asia</option>
+          <option value="5">Oceania</option>
+          <option value="6">Antarctica</option>
+        </select>
 
+        <br><br>
+
+        <label for="country">Country</label><br>
+        <select id="country" name="country">
+          <option value="0">Canada</option>
+          <option value="1">United States</option>
+          <option value="2">Mexico</option>
+          <option value="3">United Kingdom</option>
+          <option value="4">France</option>
+          <option value="5">Japan</option>
+        </select>
+
+        <br><br>
+
+        <label for="city">City</label><br>
+        <input type="text" class="title" id="city" name="city" placeholder="e.g., Calgary">
+      </td>
+<td>
+        <fieldset class="borderfield">
+          <label>Copyright?</label>
+         <br>
+          <label>
+            <input type="checkbox" name="copyright" value="0" checked>
+            All rights reserved
+          </label><br>
+
+          <label>
+            <input type="checkbox" name="copyright" value="1">
+            Creative Commons
+          </label>
+        </fieldset>
+
+        <br>
+
+        <fieldset class="borderfield">
+          Creative Commons Types
+         <br>
+        
+          <label>
+            <input type="checkbox" name="ccTypes[]" value="10">
+            Attribution
+          </label><br>
+
+          <label>
+            <input type="checkbox" name="ccTypes[]" value="11">
+            Noncommercial
+          </label><br>
+
+          <label>
+            <input type="checkbox" name="ccTypes[]" value="12">
+            No Derivative Works
+          </label><br>
+
+        </fieldset>
+      </td>
+    </tr>
+
+    
+    <tr >
+      <td colspan="2" class="license-row">
+        <label>
+          <input  type="checkbox" name="agree[]" value="20" required>
+          I accept the software license
+        </label>
+      </td>
+    </tr>
+
+   
+    <tr>
+      <td>
+        <label for="rating">Rate this photo:</label><br>
+        <input type="number" id="rating" name="rating" min="0" max="5" value="3">
+
+        <br><br>
+
+        <label for="color">Color Collection:</label><br>
+        <input type="color" id="color" name="color" value="#66cc66">
+      </td>
+
+      <td>
+         <fieldset class="borderfield">
+        <label for="dateTaken">Date Taken:</label><br>
+        <input type="date" id="dateTaken" name="dateTaken">
+
+        <br><br>
+
+        <label for="timeTaken">Time Taken:</label><br>
+        <input type="time" id="timeTaken" name="timeTaken">
+      </fieldset>
+      </td>
+    </tr>
+
+
+    <tr>
+      <td colspan="2" class="license-row">
+        <button type="submit">Submit</button>
+        <button type="reset">Clear Form</button>
+      </td>
+    </tr>
+               </table>
          </fieldset>
       </form>       
    </section>

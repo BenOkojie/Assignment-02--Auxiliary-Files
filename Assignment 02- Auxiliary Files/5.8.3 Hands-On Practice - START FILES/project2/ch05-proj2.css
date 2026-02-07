@@ -23,6 +23,9 @@ legend {
    font-weight: 500;
    font-size: 24px;
 }
+.paintings{
+ background-color: var(--color-primary-1-700) ;
+}
 fieldset {
    margin: 0.5em auto;
    background-color: var(--color-neutral-050);
@@ -32,6 +35,8 @@ fieldset {
 
 div#searchBox, div#settingsBox, div#paintingBox {
    background-color: var(--color-neutral-100);
+   margin-top: 10px;
+   padding : 10px;
 
 }
 
@@ -46,8 +51,13 @@ div#paintingBox {
 
 table thead {
    background-color: var(--color-primary-1-050) ;
-}
+   margin:0px;
 
+}
+table{
+      border-collapse: collapse;
+      width: 90%;
+}
 
 caption {
    background-color: var(--color-primary-1-800);
@@ -56,5 +66,57 @@ caption {
 }
 
 
+.submit-btn {
+  background-color: #0E7C86; 
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  font-size: 13px;
+  
+}
+.dropdown {
+   font-size: 13px;
+     padding: 8px 12px;
+     text-align: left;
+}
+table img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border: 1px solid #ccc;
+}
 
+.table-container {
+  display: flex;
+  justify-content: center;
+}
+button img {
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 1px solid #bdbdbd;
+  background: #f7f7f7;
+  border-radius: 3px;
+  cursor: pointer;
 
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-right: 1px; 
+}
+button{
+   padding: 0;
+   border: none;
+   background: none;
+   cursor: pointer;
+}
+
+th, td {
+  text-align: left;
+  vertical-align: middle;
+}
+.active {
+  background-color: #58c9d6;
+  border-color: #58c9d6;
+}

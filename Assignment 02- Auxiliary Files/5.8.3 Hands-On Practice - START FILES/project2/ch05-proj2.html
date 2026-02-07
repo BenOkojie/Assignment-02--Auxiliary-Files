@@ -8,19 +8,153 @@
    <link rel="stylesheet" href="ch05-proj2.css" />
 </head>
 <body>
-<form >
+<form action="https://www.randyconnolly.com/tests/process.php" method="get">
 <fieldset>
    <legend>Advanced Art Work Search</legend>
    
     <div id="searchBox">
-     
+
+
+  <!-- Search box -->
+  
+  <!-- Radio buttons -->
+
+    
+<input
+    type="text"
+    name="search"
+    placeholder="Search titles"
+  >
+Subject: 
+    <label>
+      <input type="radio" name="subject" value="0">
+      History
+    </label>
+
+    <label>
+      <input type="radio" name="subject" value="1">
+      Person
+    </label>
+
+    <label>
+      <input type="radio" name="subject" value="2">
+      Landscape
+    </label>
+
+
+  <select id="genre" name="filter" class="dropdown">
+   <option value="">select genre</option>
+    <option value="0">Baroque</option>
+    <option value="1">Renaissance</option>
+    <option value="2">Realism</option>
+  </select>
+
+  <input type="submit" value="Filter" class ="submit-btn">
+
+
+
     </div>   
     <div id="settingsBox">
 
+  <label for="bulk">Bulk Actions</label>
+  <select id="bulk" name="bulk" class="dropdown">
+    <option value="0">Archive</option>
+    <option value="1">Edit</option>
+    <option value="2">Delete</option>
+    <option value="3">Collection</option>
+  </select>
 
+  <input type="submit" value="Apply to all" class="submit-btn">
     </div>
     <div id="paintingBox">
+      <legend class="paintings">Paintings</legend>
+      <div class="table-container">
+      <table>
+         <thead>
+            <tr>
+               <th></th>
+               <th></th>
+               <th>Title</th>
+               <th>Artist</th>
+               <th>Year</th>
+               <th>Genre</th>
+               <th>Actions</th>
+            </tr>
+         </thead>
 
+         <tbody>
+            <tr>
+               <td><input type="checkbox" name="index[]" value="10"></td>
+               <td><img src="images/125010.jpg" alt="Portrait of Alda Christina Assink"></td>
+               <td>Portrait of Alda Christina Assink</td>
+               <td>Kruseman, Jan</td>
+               <td>1833</td>
+               <td>Realism</td>
+               <td>
+               <button type="button"><img src="images/edit.png" alt=""></button>
+               <button type="button"><img src="images/collection.png" alt=""></button>
+               <button type="button"><img src="images/delete.png" alt=""></button>
+               </td>
+            </tr>
+
+            <tr>
+               <td><input type="checkbox" name="index[]" value="20"></td>
+               <td><img src="images/125020.jpg" alt="Portrait of William II, King of the Netherlands"></td>
+               <td>Portrait of William II, King of the Netherlands</td>
+               <td>Kruseman, Jan</td>
+               <td>1839</td>
+               <td>Realism</td>
+               <td>
+               <button type="button"><img src="images/edit.png" alt=""></button>
+               <button type="button"><img src="images/collection.png" alt=""></button>
+               <button type="button"><img src="images/delete.png" alt=""></button>
+               </td>
+            </tr>
+
+            <tr>
+               <td><input type="checkbox" name="index[]" value="30"></td>
+               <td><img src="images/127010.jpg" alt="Three girls from the Amsterdam Orphanage"></td>
+               <td><em>Three girls from the Amsterdam Orphanage</em></td>
+               <td>Schwartze, Therese</td>
+               <td>1885</td>
+               <td>Realism</td>
+               <td>
+               <button type="button"><img src="images/edit.png" alt=""></button>
+               <button type="button"><img src="images/collection.png" alt=""></button>
+               <button type="button"><img src="images/delete.png" alt=""></button>
+               </td>
+            </tr>
+
+            <tr>
+               <td><input type="checkbox" name="index[]" value="40"></td>
+               <td><img src="images/128010.jpg" alt="The Windmill at Wijk bij Duurstede"></td>
+               <td><em>The Windmill at Wijk bij Duurstede</em></td>
+               <td>Ruisdael, Jacob van</td>
+               <td>1670</td>
+               <td>Dutch Golden Age</td>
+               <td>
+               <button type="button"><img src="images/edit.png" alt=""></button>
+               <button type="button"><img src="images/collection.png" alt=""></button>
+               <button type="button"><img src="images/delete.png" alt=""></button>
+               </td>
+            </tr>
+
+            <tr>
+               <td><input type="checkbox" name="index[]" value="50"></td>
+               <td><img src="images/130020.jpg" alt="Morning Ride Along the Beach"></td>
+               <td><em>Morning Ride Along the Beach</em></td>
+               <td>Mauve, Anton</td>
+               <td>1871</td>
+               <td>Realism</td>
+               <td>
+               <button type="button"><img src="images/edit.png" alt=""></button>
+               <button type="button"><img src="images/collection.png" alt=""></button>
+               <button type="button"><img src="images/delete.png" alt=""></button>
+               </td>
+            </tr>
+         </tbody>
+      </table>
+      </div>
     </div> 
 </fieldset>  
 </form>
